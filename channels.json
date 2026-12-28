@@ -416,6 +416,19 @@
    "TRACE.Africa.za": "TRACE.Africa.za",
    "WildEarth.za": "WildEarth.za"
   },
+  "https://i.mjh.nz/Foxtel/epg.xml.gz": {
+   "NAT": "NAT"
+  },
+  "https://i.mjh.nz/Plex/au.xml.gz": {
+   "697140a85d851f5e69414688-62efbb8652f7d73061eec498": "697140a85d851f5e69414688-62efbb8652f7d73061eec498",
+   "697140a85d851f5e69414688-6623c78128a167c6e5b3079c": "697140a85d851f5e69414688-6623c78128a167c6e5b3079c"
+  },
+  "https://i.mjh.nz/Plex/gb.xml.gz": {
+   "64305451fc3be5947773c339-5f170d61b898490041b49369": "64305451fc3be5947773c339-5f170d61b898490041b49369"
+  },
+  "https://i.mjh.nz/Plex/nz.xml.gz": {
+   "5e20b730f2f8d5003d739db7-69154308e449c6fdde65a661": "5e20b730f2f8d5003d739db7-69154308e449c6fdde65a661"
+  },
   "https://i.mjh.nz/Plex/us.xml.gz": {
    "6a1610bebdf296985fd95603-5f0ff263d71dcb00449ec021": "6a1610bebdf296985fd95603-5f0ff263d71dcb00449ec021",
    "6a1610bebdf296985fd95603-5fc705d7598c41002da3d4dc": "6a1610bebdf296985fd95603-5fc705d7598c41002da3d4dc",
@@ -596,6 +609,7 @@
   },
   "https://i.mjh.nz/PlutoTV/gb.xml.gz": {
    "5ad8d3a31b95267e225e4e09": "5ad8d3a31b95267e225e4e09",
+   "5ad8d796e738977e2c31094a": "5ad8d796e738977e2c31094a",
    "5bd05b4694d45d266bc951f2": "5bd05b4694d45d266bc951f2",
    "5c5c2b9d8002db3c3e0b1c6d": "5c5c2b9d8002db3c3e0b1c6d",
    "5c5c31f2f21b553c1f673fb0": "5c5c31f2f21b553c1f673fb0",
@@ -610,6 +624,7 @@
    "5ddf930548ff9b00090d5686": "5ddf930548ff9b00090d5686",
    "5e8db96bccae160007c71eec": "5e8db96bccae160007c71eec",
    "5e9ed47c26ebb000074af566": "5e9ed47c26ebb000074af566",
+   "5f6b535a278bfe000799484a": "5f6b535a278bfe000799484a",
    "600acaff5f2d6e000745effb": "600acaff5f2d6e000745effb",
    "60804d85858bd00007c5d591": "60804d85858bd00007c5d591",
    "611f85396abc84000738417b": "611f85396abc84000738417b",
@@ -1158,9 +1173,12 @@
    "6b04d1bfbd09e527332ff91c": "6b04d1bfbd09e527332ff91c"
   },
   "https://i.mjh.nz/Roku/all.xml.gz": {
+   "62945e18ab825bfd8b4995d9bd14917b": "62945e18ab825bfd8b4995d9bd14917b",
    "73991aa61267bcc005a855c7b6303afc": "73991aa61267bcc005a855c7b6303afc",
    "9e545e4543ef52bda9d68842fb583f19": "9e545e4543ef52bda9d68842fb583f19",
    "b303cec301d263aec839829966112628": "b303cec301d263aec839829966112628",
+   "b3eb95a883bfcd7b458d9ec965cedb35": "b3eb95a883bfcd7b458d9ec965cedb35",
+   "c5e8a74546771de365652cd053f73351": "c5e8a74546771de365652cd053f73351",
    "eb1dbd690001553eacdf32d7b155b933": "eb1dbd690001553eacdf32d7b155b933",
    "f453cee9c6f4a39304c55c5993e44070": "f453cee9c6f4a39304c55c5993e44070"
   },
@@ -1175,6 +1193,7 @@
    "GB3800009F0": "GB3800009F0",
    "GB4300003ZT": "GB4300003ZT",
    "GBBA220000751": "GBBA220000751",
+   "GBBA33000557H": "GBBA33000557H",
    "GBBA3300059BU": "GBBA3300059BU",
    "GBBC900003B2": "GBBC900003B2",
    "GBBC90001089": "GBBC90001089",
@@ -1199,6 +1218,8 @@
    "US400002PS": "US400002PS",
    "US4500004SQ": "US4500004SQ",
    "USAJ2200009C2": "USAJ2200009C2",
+   "USAJ30000039U": "USAJ30000039U",
+   "USAJ30000148W": "USAJ30000148W",
    "USAJ4300005PJ": "USAJ4300005PJ",
    "USBA1600001XM": "USBA1600001XM",
    "USBA2300001S8": "USBA2300001S8",
@@ -1221,6 +1242,12 @@
    "USBD42000073E": "USBD42000073E",
    "USBD700013BW": "USBD700013BW",
    "USBD7000189R": "USBD7000189R"
+  },
+  "https://i.mjh.nz/au/Melbourne/epg.xml.gz": {
+   "mjh-c31": "mjh-c31"
+  },
+  "https://i.mjh.nz/au/Sydney/epg.xml.gz": {
+   "mjh-abc-tv-plus": "mjh-abc-tv-plus"
   },
   "https://iptv-epg.org/files/epg-au.xml.gz": {
    "10bold.au": "10bold.au",
@@ -1382,26 +1409,109 @@
    "SkyRacing1.au": "SkyRacing1.au",
    "SkyRacing2.au": "SkyRacing2.au"
   },
+  "https://www.open-epg.com/files/barbados.xml.gz": {
+   "CBCTV8.bb": "CBCTV8.bb"
+  },
+  "https://www.open-epg.com/files/bulgaria.xml.gz": {
+   "DisneyChannelEn.bg": "DisneyChannelEn.bg"
+  },
   "https://www.open-epg.com/files/canada.xml.gz": {
+   "ADULTSWIMWEST.ca": "ADULTSWIMWEST.ca",
    "FEVATV.ca": "FEVATV.ca",
    "StingrayCozyCafe.ca": "StingrayCozyCafe.ca",
    "StingrayEverything80s.ca": "StingrayEverything80s.ca",
    "StingrayStarGaze.ca": "StingrayStarGaze.ca"
   },
+  "https://www.open-epg.com/files/czech.xml.gz": {
+   "MusicBoxClassic.cz": "MusicBoxClassic.cz",
+   "MusicBoxDance.cz": "MusicBoxDance.cz",
+   "MusicBoxHits.cz": "MusicBoxHits.cz",
+   "MusicBoxSexy.cz": "MusicBoxSexy.cz",
+   "YachtingTV.cz": "YachtingTV.cz"
+  },
+  "https://www.open-epg.com/files/egypt.xml.gz": {
+   "OSNTVMoviesHollywood.eg": "OSNTVMoviesHollywood.eg",
+   "OSNTVShowcase.eg": "OSNTVShowcase.eg"
+  },
+  "https://www.open-epg.com/files/france.xml.gz": {
+   "TCMCinema.fr": "TCMCinema.fr"
+  },
   "https://www.open-epg.com/files/germany.xml.gz": {
    "Motorvisionplus.de": "Motorvisionplus.de",
    "NickComedyCentralplus1.de": "NickComedyCentralplus1.de"
   },
+  "https://www.open-epg.com/files/hungary.xml.gz": {
+   "IDInvestigationDiscovery.hu": "IDInvestigationDiscovery.hu"
+  },
   "https://www.open-epg.com/files/india.xml.gz": {
-   "ETNowSwadesh.in": "ETNowSwadesh.in"
+   "ETNowSwadesh.in": "ETNowSwadesh.in",
+   "Travelxp.in": "Travelxp.in"
   },
   "https://www.open-epg.com/files/ireland.xml.gz": {
    "SkyNews.ie": "SkyNews.ie"
   },
+  "https://www.open-epg.com/files/italy.xml.gz": {
+   "Hgtv.it": "Hgtv.it"
+  },
+  "https://www.open-epg.com/files/japan.xml.gz": {
+   "DisneyChannel.jp": "DisneyChannel.jp",
+   "MTV.jp": "MTV.jp"
+  },
   "https://www.open-epg.com/files/newzealand.xml.gz": {
    "JuiceTV.nz": "JuiceTV.nz"
   },
+  "https://www.open-epg.com/files/poland.xml.gz": {
+   "FILMBOXPlusComedy.pl": "FILMBOXPlusComedy.pl",
+   "FILMBOXPlusFestival.pl": "FILMBOXPlusFestival.pl",
+   "TVPWorld.pl": "TVPWorld.pl"
+  },
+  "https://www.open-epg.com/files/qatar.xml.gz": {
+   "beINSPORTSEN1.qa": "beINSPORTSEN1.qa",
+   "beINSPORTSEN2.qa": "beINSPORTSEN2.qa"
+  },
+  "https://www.open-epg.com/files/romania.xml.gz": {
+   "CrimeAndInvestigation.ro": "CrimeAndInvestigation.ro",
+   "FilmBoxPlusLoveAndCrime.ro": "FilmBoxPlusLoveAndCrime.ro",
+   "FoodNetwork.ro": "FoodNetwork.ro",
+   "HGTV.ro": "HGTV.ro",
+   "NationalGeographic.ro": "NationalGeographic.ro",
+   "NickToons.ro": "NickToons.ro"
+  },
+  "https://www.open-epg.com/files/russia.xml.gz": {
+   "RTDocumentary.ru": "RTDocumentary.ru",
+   "RedBullTVUK.ru": "RedBullTVUK.ru"
+  },
+  "https://www.open-epg.com/files/saudiarabia.xml.gz": {
+   "MBCMaxEn.sa": "MBCMaxEn.sa",
+   "OSNtvMoviesActionEn.sa": "OSNtvMoviesActionEn.sa"
+  },
+  "https://www.open-epg.com/files/singapore.xml.gz": {
+   "Cinemax.sg": "Cinemax.sg",
+   "DreamWorks.sg": "DreamWorks.sg",
+   "HBO.sg": "HBO.sg",
+   "HGTV.sg": "HGTV.sg",
+   "HISTORY.sg": "HISTORY.sg"
+  },
+  "https://www.open-epg.com/files/spain.xml.gz": {
+   "AXN.es": "AXN.es",
+   "RealMadridTV.es": "RealMadridTV.es",
+   "TCM.es": "TCM.es",
+   "Trailers.es": "Trailers.es"
+  },
+  "https://www.open-epg.com/files/thailand.xml.gz": {
+   "NBT.th": "NBT.th"
+  },
+  "https://www.open-epg.com/files/trinidad.xml.gz": {
+   "TRINITYTV.tt": "TRINITYTV.tt"
+  },
+  "https://www.open-epg.com/files/uae.xml.gz": {
+   "MoviesAction.ae": "MoviesAction.ae"
+  },
+  "https://www.open-epg.com/files/uganda.xml.gz": {
+   "SALTTV.ug": "SALTTV.ug"
+  },
   "https://www.open-epg.com/files/unitedkingdom.xml.gz": {
+   "AmazingFacts.uk": "AmazingFacts.uk",
    "BBCOne.uk": "BBCOne.uk",
    "BBCOneEM.uk": "BBCOneEM.uk",
    "BBCOneEast.uk": "BBCOneEast.uk",
@@ -1420,11 +1530,13 @@
    "BBCTwoWales.uk": "BBCTwoWales.uk",
    "FaithUK.uk": "FaithUK.uk",
    "HobbyMaker.uk": "HobbyMaker.uk",
+   "ItIsWrittenTV.uk": "ItIsWrittenTV.uk",
    "MTV.uk": "MTV.uk",
    "NewMediaTV.uk": "NewMediaTV.uk",
    "PBC.uk": "PBC.uk"
   },
   "https://www.open-epg.com/files/unitedstates.xml.gz": {
+   "3ABN.us": "3ABN.us",
    "ABCWDIODuluthMN.us": "ABCWDIODuluthMN.us",
    "ABCWFTSTampaFL.us": "ABCWFTSTampaFL.us",
    "ABCWSOCCharlotteNC.us": "ABCWSOCCharlotteNC.us",
@@ -1439,6 +1551,7 @@
    "CBSKWTVOklahomaCityOK.us": "CBSKWTVOklahomaCityOK.us",
    "CBSWOIOClevelandShakerHeightsOH.us": "CBSWOIOClevelandShakerHeightsOH.us",
    "CBSWTVFNashvilleTN.us": "CBSWTVFNashvilleTN.us",
+   "CFNCATHOLICFAITHNETWORK.us": "CFNCATHOLICFAITHNETWORK.us",
    "CMTV.us": "CMTV.us",
    "CNNInternationalNorthAmerica.us": "CNNInternationalNorthAmerica.us",
    "COMEDY.us": "COMEDY.us",
@@ -1486,12 +1599,17 @@
    "ReutersTV.us": "ReutersTV.us",
    "RevryNews.us": "RevryNews.us",
    "SBN.us": "SBN.us",
+   "SUMtv.us": "SUMtv.us",
    "SalemNewsChannel.us": "SalemNewsChannel.us",
    "ScaresByShudder.us": "ScaresByShudder.us",
    "ScientologyNetwork.us": "ScientologyNetwork.us",
    "SpaceScienceNow.us": "SpaceScienceNow.us",
+   "StingrayHolidayHits.us": "StingrayHolidayHits.us",
+   "TDAmeritrade.us": "TDAmeritrade.us",
    "TED.us": "TED.us",
+   "TYTTheYoungTurks.us": "TYTTheYoungTurks.us",
    "TheCountryNetwork.us": "TheCountryNetwork.us",
+   "TheGrio.us": "TheGrio.us",
    "TheUTooWCIUDT2ChicagoIL.us": "TheUTooWCIUDT2ChicagoIL.us",
    "TrueCrimeNetwork.us": "TrueCrimeNetwork.us",
    "WFTTDT.us": "WFTTDT.us",
@@ -1499,7 +1617,14 @@
    "WHIPLASH.us": "WHIPLASH.us",
    "WHIPLASHCINEMA.us": "WHIPLASHCINEMA.us",
    "WeatherSpy.us": "WeatherSpy.us",
+   "Wired2Fish.us": "Wired2Fish.us",
    "YTA.us": "YTA.us"
+  },
+  "https://www.open-epg.com/files/venezuela.xml.gz": {
+   "TELESUR.ve": "TELESUR.ve"
+  },
+  "https://www.open-epg.com/files/vietnam.xml.gz": {
+   "BoxHits.vn": "BoxHits.vn"
   }
  }
 }
