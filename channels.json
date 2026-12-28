@@ -37,7 +37,6 @@
    "BilliardTV.us@SD": "BilliardTV.us@SD",
    "BloombergOriginals.us@SD": "BloombergOriginals.us@SD",
    "BloombergTV.us@Plus": "BloombergTV.us@Plus",
-   "BounceXL.us@SD": "BounceXL.us@SD",
    "Bravo.us@East": "Bravo.us@East",
    "BritBoxMysteries.us@SD": "BritBoxMysteries.us@SD",
    "CBCNewsNetwork.ca@SD": "CBCNewsNetwork.ca@SD",
@@ -94,7 +93,6 @@
    "GrjngoWesternMovies.de@SD": "GrjngoWesternMovies.de@SD",
    "GustoTV.ca@SD": "GustoTV.ca@SD",
    "HBCUGOSports.us@SD": "HBCUGOSports.us@SD",
-   "HallmarkMoviesMore.us@SD": "HallmarkMoviesMore.us@SD",
    "HallmarkMoviesMysteries.us@East": "HallmarkMoviesMysteries.us@East",
    "HauntTV.ca@SD": "HauntTV.ca@SD",
    "Heartland.us@Eastern": "Heartland.us@Eastern",
@@ -164,7 +162,6 @@
    "RealWild.uk@SD": "RealWild.uk@SD",
    "Reelz.us@SD": "Reelz.us@SD",
    "RetroCrush.us@SD": "RetroCrush.us@SD",
-   "Revry.us@SD": "Revry.us@SD",
    "RiffTrax.us@US": "RiffTrax.us@US",
    "SNLVault.us@SD": "SNLVault.us@SD",
    "SPEEDVISION.us@SD": "SPEEDVISION.us@SD",
@@ -226,7 +223,6 @@
    "WorldPokerTour.us@US": "WorldPokerTour.us@US",
    "WuTangCollection.us@SD": "WuTangCollection.us@SD",
    "XFCTV.us@SD": "XFCTV.us@SD",
-   "YuGiOh.us@SD": "YuGiOh.us@SD",
    "beINSPORTSXTRA.us@SD": "beINSPORTSXTRA.us@SD",
    "truTV.us@East": "truTV.us@East"
   },
@@ -267,11 +263,8 @@
    "SkyShowtime.2.dk": "SkyShowtime.2.dk"
   },
   "https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz": {
-   "CNBC.TV18.Prime.in": "CNBC.TV18.Prime.in",
    "CNN.NEWS.18.in": "CNN.NEWS.18.in",
    "CVR.English.in": "CVR.English.in",
-   "GoodNews.Channel.in": "GoodNews.Channel.in",
-   "Grace.TV.in": "Grace.TV.in",
    "Hi.Dost!.in": "Hi.Dost!.in",
    "History.TV18.SD.in": "History.TV18.SD.in",
    "India.Today.in": "India.Today.in",
@@ -295,7 +288,6 @@
    "BBC.News.UK.(GB,EN).no": "BBC.News.UK.(GB,EN).no"
   },
   "https://epgshare01.online/epgshare01/epg_ripper_NZ1.xml.gz": {
-   "Firstlight.nz": "Firstlight.nz",
    "HGTV.nz": "HGTV.nz"
   },
   "https://epgshare01.online/epgshare01/epg_ripper_PH2.xml.gz": {
@@ -331,7 +323,6 @@
    "TBN.us": "TBN.us"
   },
   "https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz": {
-   "BBC.One.West.HD.uk": "BBC.One.West.HD.uk",
    "BBC.Three.HD.uk": "BBC.Three.HD.uk",
    "BBC.Two.HD.uk": "BBC.Two.HD.uk",
    "BLAZE.uk": "BLAZE.uk",
@@ -341,7 +332,6 @@
    "GOD.Channel.uk": "GOD.Channel.uk",
    "GREAT!.movies.uk": "GREAT!.movies.uk",
    "GREAT!.romance.uk": "GREAT!.romance.uk",
-   "LoveWorld.HD.uk": "LoveWorld.HD.uk",
    "MUTV.HD.uk": "MUTV.HD.uk",
    "NOW.70s.uk": "NOW.70s.uk",
    "NOW.80s.uk": "NOW.80s.uk",
@@ -367,7 +357,6 @@
    "CHARGE!.us2": "CHARGE!.us2",
    "CNN.International.us2": "CNN.International.us2",
    "Comet.us2": "Comet.us2",
-   "DUCKTV.us2": "DUCKTV.us2",
    "Free.Speech.TV.us2": "Free.Speech.TV.us2",
    "Fun.Roads.us2": "Fun.Roads.us2",
    "Great.Entertainment.Television.us2": "Great.Entertainment.Television.us2",
@@ -993,7 +982,6 @@
    "6450209d939a5900084dba1d": "6450209d939a5900084dba1d",
    "6452c77ed3fdde00080eb3a8": "6452c77ed3fdde00080eb3a8",
    "6452c814939a590008567a3b": "6452c814939a590008567a3b",
-   "645e7828e1979c00087b75b4": "645e7828e1979c00087b75b4",
    "649b6898f2ec0000081a9460": "649b6898f2ec0000081a9460",
    "649ddbfb6f29ec000874ca9e": "649ddbfb6f29ec000874ca9e",
    "64b585f84ea480000838e446": "64b585f84ea480000838e446",
@@ -1206,7 +1194,6 @@
    "INBA49000067X": "INBA49000067X",
    "INBA4900020A5": "INBA4900020A5",
    "INBC2800001D8": "INBC2800001D8",
-   "INBD1300008ZY": "INBD1300008ZY",
    "INBD25000021N": "INBD25000021N"
   },
   "https://i.mjh.nz/SamsungTVPlus/us.xml.gz": {
@@ -1282,15 +1269,12 @@
    "PBSWNJT.us": "PBSWNJT.us",
    "VSIN.us": "VSIN.us",
    "americasvoice.us": "americasvoice.us",
-   "bxarts.us": "bxarts.us",
-   "bxculture.us": "bxculture.us",
    "bxinform.us": "bxinform.us",
    "bxinspire.us": "bxinspire.us",
    "bxomni.us": "bxomni.us",
    "daretodream.us": "daretodream.us",
    "sonymovies.us": "sonymovies.us",
-   "westerns4u.us": "westerns4u.us",
-   "wlmb.us": "wlmb.us"
+   "westerns4u.us": "westerns4u.us"
   },
   "https://raw.githubusercontent.com/ferteque/Curated-M3U-Repository/main/epg6.xml.gz": {
    "555113": "555113",
@@ -1343,11 +1327,7 @@
    "YachtingTV.cz": "YachtingTV.cz"
   },
   "https://www.open-epg.com/files/egypt.xml.gz": {
-   "OSNTVMoviesHollywood.eg": "OSNTVMoviesHollywood.eg",
    "OSNTVShowcase.eg": "OSNTVShowcase.eg"
-  },
-  "https://www.open-epg.com/files/france.xml.gz": {
-   "TCMCinema.fr": "TCMCinema.fr"
   },
   "https://www.open-epg.com/files/germany.xml.gz": {
    "Motorvisionplus.de": "Motorvisionplus.de",
@@ -1375,8 +1355,7 @@
   },
   "https://www.open-epg.com/files/poland.xml.gz": {
    "FILMBOXPlusComedy.pl": "FILMBOXPlusComedy.pl",
-   "FILMBOXPlusFestival.pl": "FILMBOXPlusFestival.pl",
-   "TVPWorld.pl": "TVPWorld.pl"
+   "FILMBOXPlusFestival.pl": "FILMBOXPlusFestival.pl"
   },
   "https://www.open-epg.com/files/qatar.xml.gz": {
    "beINSPORTSEN1.qa": "beINSPORTSEN1.qa",
@@ -1399,7 +1378,6 @@
    "OSNtvMoviesActionEn.sa": "OSNtvMoviesActionEn.sa"
   },
   "https://www.open-epg.com/files/singapore.xml.gz": {
-   "Cinemax.sg": "Cinemax.sg",
    "DreamWorks.sg": "DreamWorks.sg",
    "HBO.sg": "HBO.sg",
    "HGTV.sg": "HGTV.sg",
@@ -1408,17 +1386,10 @@
   "https://www.open-epg.com/files/spain.xml.gz": {
    "AXN.es": "AXN.es",
    "RealMadridTV.es": "RealMadridTV.es",
-   "TCM.es": "TCM.es",
    "Trailers.es": "Trailers.es"
   },
   "https://www.open-epg.com/files/thailand.xml.gz": {
    "NBT.th": "NBT.th"
-  },
-  "https://www.open-epg.com/files/trinidad.xml.gz": {
-   "TRINITYTV.tt": "TRINITYTV.tt"
-  },
-  "https://www.open-epg.com/files/uae.xml.gz": {
-   "MoviesAction.ae": "MoviesAction.ae"
   },
   "https://www.open-epg.com/files/uganda.xml.gz": {
    "SALTTV.ug": "SALTTV.ug"
@@ -1426,21 +1397,7 @@
   "https://www.open-epg.com/files/unitedkingdom.xml.gz": {
    "AmazingFacts.uk": "AmazingFacts.uk",
    "BBCOne.uk": "BBCOne.uk",
-   "BBCOneEM.uk": "BBCOneEM.uk",
-   "BBCOneEast.uk": "BBCOneEast.uk",
-   "BBCOneNEandC.uk": "BBCOneNEandC.uk",
-   "BBCOneNI.uk": "BBCOneNI.uk",
-   "BBCOneNWest.uk": "BBCOneNWest.uk",
-   "BBCOneSEast.uk": "BBCOneSEast.uk",
-   "BBCOneSWest.uk": "BBCOneSWest.uk",
-   "BBCOneScotland.uk": "BBCOneScotland.uk",
-   "BBCOneSouth.uk": "BBCOneSouth.uk",
-   "BBCOneWM.uk": "BBCOneWM.uk",
-   "BBCOneWales.uk": "BBCOneWales.uk",
-   "BBCOneYorks.uk": "BBCOneYorks.uk",
    "BBCScotland.uk": "BBCScotland.uk",
-   "BBCTwoNI.uk": "BBCTwoNI.uk",
-   "BBCTwoWales.uk": "BBCTwoWales.uk",
    "FaithUK.uk": "FaithUK.uk",
    "HobbyMaker.uk": "HobbyMaker.uk",
    "ItIsWrittenTV.uk": "ItIsWrittenTV.uk",
@@ -1465,18 +1422,17 @@
    "CTN.us": "CTN.us",
    "Choppertown.us": "Choppertown.us",
    "Circle.us": "Circle.us",
-   "ClassicArtsShowcase.us": "ClassicArtsShowcase.us",
    "Cornerstone.us": "Cornerstone.us",
    "DiscoveryTurbo.us": "DiscoveryTurbo.us",
    "EWTN.us": "EWTN.us",
    "FITE247.us": "FITE247.us",
    "FOXKICUKTVUPlusSanFranciscoOaklandSanJos.us": "FOXKICUKTVUPlusSanFranciscoOaklandSanJos.us",
    "FOXWFLDChicagoIL.us": "FOXWFLDChicagoIL.us",
-   "FOXWFXTBostonMA.us": "FOXWFXTBostonMA.us",
    "FOXWOFLOrlandoFL.us": "FOXWOFLOrlandoFL.us",
    "FearFactor.us": "FearFactor.us",
    "FloHockey.us": "FloHockey.us",
    "FloRacing.us": "FloRacing.us",
+   "HallmarkMoviesAndMore.us": "HallmarkMoviesAndMore.us",
    "IONMystery.us": "IONMystery.us",
    "JoelOsteen.us": "JoelOsteen.us",
    "JohnnyCarsonTV.us": "JohnnyCarsonTV.us",
@@ -1484,10 +1440,8 @@
    "KOKIDT.us": "KOKIDT.us",
    "KPCBDT.us": "KPCBDT.us",
    "KPVMLD.us": "KPVMLD.us",
-   "KSCEDT.us": "KSCEDT.us",
    "KSCNDT.us": "KSCNDT.us",
    "KVCRDT.us": "KVCRDT.us",
-   "KVTNDT.us": "KVTNDT.us",
    "LIVEXLIVE.us": "LIVEXLIVE.us",
    "LaffMore.us": "LaffMore.us",
    "MeritStreet.us": "MeritStreet.us",
@@ -1520,6 +1474,9 @@
    "WeatherSpy.us": "WeatherSpy.us",
    "Wired2Fish.us": "Wired2Fish.us",
    "YTA.us": "YTA.us"
+  },
+  "https://www.open-epg.com/files/uruguay.xml.gz": {
+   "UniversalCinema.uy": "UniversalCinema.uy"
   },
   "https://www.open-epg.com/files/venezuela.xml.gz": {
    "TELESUR.ve": "TELESUR.ve"
