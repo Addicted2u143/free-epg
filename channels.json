@@ -9,6 +9,7 @@
    "5bdce04659ee03633e758130": "5bdce04659ee03633e758130",
    "60f760bbdf090700075d7bfe": "60f760bbdf090700075d7bfe",
    "627e347795b0f50af26d78f9": "627e347795b0f50af26d78f9",
+   "62fbf197c67d52bddf74cc87": "62fbf197c67d52bddf74cc87",
    "639b8d803f4612cc150a5721": "639b8d803f4612cc150a5721",
    "6720271c727d52d7a0e0b495": "6720271c727d52d7a0e0b495",
    "68e40b54cba140ddfe5fb3b5": "68e40b54cba140ddfe5fb3b5",
@@ -69,6 +70,7 @@
    "EKeepingUp.us@SD": "EKeepingUp.us@SD",
    "EbonyTVbyLionsgate.us@SD": "EbonyTVbyLionsgate.us@SD",
    "ElectricNow.us@SD": "ElectricNow.us@SD",
+   "EuronewsEnglish.fr@SD": "EuronewsEnglish.fr@SD",
    "F1Channel.ie@US": "F1Channel.ie@US",
    "FIFAPlus.uk@UnitedStates": "FIFAPlus.uk@UnitedStates",
    "FUELTV.pt@EMEA": "FUELTV.pt@EMEA",
@@ -169,6 +171,7 @@
    "SPEEDVISION.us@SD": "SPEEDVISION.us@SD",
    "ScrippsNews.us@SD": "ScrippsNews.us@SD",
    "ShowtimeFamilyZone.us@East": "ShowtimeFamilyZone.us@East",
+   "SoReal.us@US": "SoReal.us@US",
    "SparkTVLightLove.us@SD": "SparkTVLightLove.us@SD",
    "SportsGrid.us@SD": "SportsGrid.us@SD",
    "Stadium.us@SD": "Stadium.us@SD",
@@ -236,6 +239,11 @@
    "plex.tv.REELZ.Famous.&.Infamous.plex": "plex.tv.REELZ.Famous.&.Infamous.plex",
    "plex.tv.The.Carol.Burnett.Show.plex": "plex.tv.The.Carol.Burnett.Show.plex"
   },
+  "https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz": {
+   "CGTN-Documentary.au": "CGTN-Documentary.au",
+   "CGTN.au": "CGTN.au",
+   "RealLife.au": "RealLife.au"
+  },
   "https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz": {
    "3ABN.Canada.Network.ca2": "3ABN.Canada.Network.ca2",
    "CHCO.ca2": "CHCO.ca2",
@@ -253,6 +261,12 @@
    "Stingray.The.Spa.ca2": "Stingray.The.Spa.ca2",
    "WILD.TV.ca2": "WILD.TV.ca2"
   },
+  "https://epgshare01.online/epgshare01/epg_ripper_DK1.xml.gz": {
+   "Eurosport.1.dk": "Eurosport.1.dk",
+   "Eurosport.2.dk": "Eurosport.2.dk",
+   "SkyShowtime.1.dk": "SkyShowtime.1.dk",
+   "SkyShowtime.2.dk": "SkyShowtime.2.dk"
+  },
   "https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz": {
    "CNBC.TV18.Prime.in": "CNBC.TV18.Prime.in",
    "CNN.NEWS.18.in": "CNN.NEWS.18.in",
@@ -262,11 +276,13 @@
    "Hi.Dost!.in": "Hi.Dost!.in",
    "History.TV18.SD.in": "History.TV18.SD.in",
    "India.Today.in": "India.Today.in",
+   "KCM.in": "KCM.in",
    "NDTV.24x7.in": "NDTV.24x7.in",
    "News.X.World.in": "News.X.World.in",
    "News.X.in": "News.X.in",
    "North.East.Live.in": "North.East.Live.in",
    "Pickleball.Now.in": "Pickleball.Now.in",
+   "Red.Bull.TV.in": "Red.Bull.TV.in",
    "Travelxp.HD.in": "Travelxp.HD.in",
    "Wion.in": "Wion.in"
   },
@@ -276,6 +292,9 @@
    "[275].K24.ke": "[275].K24.ke",
    "[276].Kameme.TV.ke": "[276].Kameme.TV.ke"
   },
+  "https://epgshare01.online/epgshare01/epg_ripper_NO1.xml.gz": {
+   "BBC.News.UK.(GB,EN).no": "BBC.News.UK.(GB,EN).no"
+  },
   "https://epgshare01.online/epgshare01/epg_ripper_NZ1.xml.gz": {
    "Firstlight.nz": "Firstlight.nz",
    "HGTV.nz": "HGTV.nz"
@@ -283,6 +302,31 @@
   "https://epgshare01.online/epgshare01/epg_ripper_PH2.xml.gz": {
    "Premier.Sports.2.ph": "Premier.Sports.2.ph",
    "Tap.Sports.ph": "Tap.Sports.ph"
+  },
+  "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz": {
+   "plex.tv.Cindie.TV.plex": "plex.tv.Cindie.TV.plex",
+   "plex.tv.Cricket.Gold.plex": "plex.tv.Cricket.Gold.plex",
+   "plex.tv.Hard.Knocks.plex": "plex.tv.Hard.Knocks.plex",
+   "plex.tv.Stingray.Soul.Storm.plex": "plex.tv.Stingray.Soul.Storm.plex",
+   "plex.tv.World.Billiards.TV.plex": "plex.tv.World.Billiards.TV.plex"
+  },
+  "https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz": {
+   "DK:.Sports.First.TV.be": "DK:.Sports.First.TV.be",
+   "ES:.Rally.TV.FAST+.be": "ES:.Rally.TV.FAST+.be",
+   "FI:.Deadly.Women.be": "FI:.Deadly.Women.be",
+   "NL:.American.Crime.Channel.be": "NL:.American.Crime.Channel.be",
+   "NL:.Waterbear.be": "NL:.Waterbear.be",
+   "PL:.BuzzFeed.Unsolved.be": "PL:.BuzzFeed.Unsolved.be",
+   "SE:.Homes.Under.the.Hammer.be": "SE:.Homes.Under.the.Hammer.be",
+   "UK:.Inside.Crime.be": "UK:.Inside.Crime.be",
+   "UK:.Mystery.TV.be": "UK:.Mystery.TV.be"
+  },
+  "https://epgshare01.online/epgshare01/epg_ripper_SE1.xml.gz": {
+   "[NAUTCH].Nautical.Channel.se": "[NAUTCH].Nautical.Channel.se"
+  },
+  "https://epgshare01.online/epgshare01/epg_ripper_SG1.xml.gz": {
+   "France.24.(English).sg": "France.24.(English).sg",
+   "Premier.Sports.sg": "Premier.Sports.sg"
   },
   "https://epgshare01.online/epgshare01/epg_ripper_TBNPLUS1.xml.gz": {
    "TBN.us": "TBN.us"
@@ -298,6 +342,7 @@
    "GOD.Channel.uk": "GOD.Channel.uk",
    "GREAT!.movies.uk": "GREAT!.movies.uk",
    "GREAT!.romance.uk": "GREAT!.romance.uk",
+   "LoveWorld.HD.uk": "LoveWorld.HD.uk",
    "MUTV.HD.uk": "MUTV.HD.uk",
    "NOW.70s.uk": "NOW.70s.uk",
    "NOW.80s.uk": "NOW.80s.uk",
@@ -305,6 +350,7 @@
    "Now.Rock.uk": "Now.Rock.uk",
    "PBS.America.uk": "PBS.America.uk",
    "TBN.UK.uk": "TBN.UK.uk",
+   "TRT.World.HD.uk": "TRT.World.HD.uk",
    "True.Crime.uk": "True.Crime.uk",
    "revelation.uk": "revelation.uk",
    "talkSPORT.uk": "talkSPORT.uk"
@@ -322,6 +368,7 @@
    "CHARGE!.us2": "CHARGE!.us2",
    "CNN.International.us2": "CNN.International.us2",
    "Comet.us2": "Comet.us2",
+   "DUCKTV.us2": "DUCKTV.us2",
    "Free.Speech.TV.us2": "Free.Speech.TV.us2",
    "Fun.Roads.us2": "Fun.Roads.us2",
    "Great.Entertainment.Television.us2": "Great.Entertainment.Television.us2",
@@ -353,16 +400,20 @@
    "Right.Now.TV.us2": "Right.Now.TV.us2",
    "TBN.Inspire.us2": "TBN.Inspire.us2",
    "TCT.us2": "TCT.us2",
-   "The.Archive.us2": "The.Archive.us2",
    "The.Nest.us2": "The.Nest.us2",
    "The.Word.Network.us2": "The.Word.Network.us2",
    "World.Harvest.Television.us2": "World.Harvest.Television.us2"
   },
   "https://epgshare01.online/epgshare01/epg_ripper_WHALETVPLUS1.xml.gz": {
-   "Bark.TV.us": "Bark.TV.us"
+   "Autentic.History.us": "Autentic.History.us",
+   "Autentic.Travel.us": "Autentic.Travel.us",
+   "Bark.TV.us": "Bark.TV.us",
+   "Love.The.Planet.us": "Love.The.Planet.us",
+   "Trace.Sport.Stars.us": "Trace.Sport.Stars.us"
   },
   "https://epgshare01.online/epgshare01/epg_ripper_ZA1.xml.gz": {
    "SABC.News.za": "SABC.News.za",
+   "TRACE.Africa.za": "TRACE.Africa.za",
    "WildEarth.za": "WildEarth.za"
   },
   "https://i.mjh.nz/Plex/us.xml.gz": {
@@ -376,6 +427,7 @@
    "6a1610bebdf296985fd95603-621671d05abdd3d5556a1baf": "6a1610bebdf296985fd95603-621671d05abdd3d5556a1baf",
    "6a1610bebdf296985fd95603-621674502c2627c068e73ada": "6a1610bebdf296985fd95603-621674502c2627c068e73ada",
    "6a1610bebdf296985fd95603-62ba4aaff663580a7238f327": "6a1610bebdf296985fd95603-62ba4aaff663580a7238f327",
+   "6a1610bebdf296985fd95603-644b13a3a1c0a5b2024c8403": "6a1610bebdf296985fd95603-644b13a3a1c0a5b2024c8403",
    "6a1610bebdf296985fd95603-646c0dfbfb58444e4e1e262d": "6a1610bebdf296985fd95603-646c0dfbfb58444e4e1e262d",
    "6a1610bebdf296985fd95603-656fb850cb7e8e6a9bc3f36e": "6a1610bebdf296985fd95603-656fb850cb7e8e6a9bc3f36e",
    "6a1610bebdf296985fd95603-69d80ed5db43551137a2ff86": "6a1610bebdf296985fd95603-69d80ed5db43551137a2ff86",
@@ -1105,6 +1157,13 @@
    "6afc7b4b5db95e3dace4712e": "6afc7b4b5db95e3dace4712e",
    "6b04d1bfbd09e527332ff91c": "6b04d1bfbd09e527332ff91c"
   },
+  "https://i.mjh.nz/Roku/all.xml.gz": {
+   "73991aa61267bcc005a855c7b6303afc": "73991aa61267bcc005a855c7b6303afc",
+   "9e545e4543ef52bda9d68842fb583f19": "9e545e4543ef52bda9d68842fb583f19",
+   "b303cec301d263aec839829966112628": "b303cec301d263aec839829966112628",
+   "eb1dbd690001553eacdf32d7b155b933": "eb1dbd690001553eacdf32d7b155b933",
+   "f453cee9c6f4a39304c55c5993e44070": "f453cee9c6f4a39304c55c5993e44070"
+  },
   "https://i.mjh.nz/SamsungTVPlus/ca.xml.gz": {
    "CA1400003R3": "CA1400003R3",
    "CA4000013R": "CA4000013R",
@@ -1115,13 +1174,18 @@
    "GB3800003OS": "GB3800003OS",
    "GB3800009F0": "GB3800009F0",
    "GB4300003ZT": "GB4300003ZT",
+   "GBBA220000751": "GBBA220000751",
    "GBBA3300059BU": "GBBA3300059BU",
    "GBBC900003B2": "GBBC900003B2",
    "GBBC90001089": "GBBC90001089",
    "GBBD1100008YW": "GBBD1100008YW"
   },
   "https://i.mjh.nz/SamsungTVPlus/in.xml.gz": {
+   "IN330000528": "IN330000528",
+   "IN3300006TC": "IN3300006TC",
    "IN8000186A": "IN8000186A",
+   "INBA4900004W9": "INBA4900004W9",
+   "INBA49000067X": "INBA49000067X",
    "INBA4900020A5": "INBA4900020A5",
    "INBC2800001D8": "INBC2800001D8",
    "INBD1300008ZY": "INBD1300008ZY",
@@ -1292,6 +1356,16 @@
    "sonymovies.us": "sonymovies.us",
    "westerns4u.us": "westerns4u.us",
    "wlmb.us": "wlmb.us"
+  },
+  "https://raw.githubusercontent.com/ferteque/Curated-M3U-Repository/main/epg6.xml.gz": {
+   "TheArchive.us": "TheArchive.us",
+   "citynews247toronto.ca": "citynews247toronto.ca",
+   "dust.us": "dust.us",
+   "starzwest.us": "starzwest.us",
+   "talktv.uk": "talktv.uk",
+   "tbswest.us": "tbswest.us",
+   "tntwest.us": "tntwest.us",
+   "trutvwest.us": "trutvwest.us"
   },
   "https://www.open-epg.com/files/australia.xml.gz": {
    "ABCTVACT.au": "ABCTVACT.au",
