@@ -1,15 +1,19 @@
 #!/usr/bin/env python3
-"""Free Channels combined guide builder (v1).
+"""Free Channels combined guide builder (v2).
 
 Reads channels.json (which guide IDs to take from which source), downloads each
 source, keeps only those channels, and writes one small guide.xml.gz.
+v2: also writes placeholder ("dummy") listings for 24/7 streams that have no
+real schedule (channels.json "dummy" section), so TiviMate never says No information.
 Runs every night on GitHub Actions. Nothing to edit here day to day.
 """
 import gzip, json, sys, time, urllib.request, datetime as dt
+from xml.sax.saxutils import escape, quoteattr
 from lxml import etree
 
 KEEP_PAST_H = 6      # keep shows that ended up to 6 hours ago
 KEEP_AHEAD_D = 4     # keep shows starting up to 4 days ahead
+DUMMY_BLOCK_H = 1    # length of each placeholder block, in hours
 UA = 'Mozilla/5.0 (FreeChannelsEPG; 1 download per source per day)'
 
 def when(s):
@@ -34,8 +38,27 @@ def stream(url):
             time.sleep(20)
     return None
 
+def dummies(dmap, lo, hi):
+    """Placeholder channel + hourly blocks for each 24/7 stream with no real schedule."""
+    chans, progs = [], []
+    start = lo.replace(minute=0, second=0, microsecond=0)
+    for cid, name in dmap.items():
+        chans.append(f'<channel id={quoteattr(cid)}><display-name>{escape(name)}</display-name></channel>\n')
+        title = escape(f'{name} Live News')
+        desc = escape('24/7 local news stream: newscasts, live coverage, weather and replays. '
+                      'Network shows are not carried on this stream.')
+        t = start
+        while t < hi:
+            e = t + dt.timedelta(hours=DUMMY_BLOCK_H)
+            progs.append(f'<programme start="{t:%Y%m%d%H%M%S} +0000" stop="{e:%Y%m%d%H%M%S} +0000" '
+                         f'channel={quoteattr(cid)}><title>{title}</title><desc>{desc}</desc>'
+                         f'<category>News</category></programme>\n')
+            t = e
+    return chans, progs
+
 def main(cfg='channels.json', out='guide.xml.gz'):
-    sources = json.load(open(cfg, encoding='utf-8'))['sources']
+    conf = json.load(open(cfg, encoding='utf-8'))
+    sources = conf['sources']
     now = dt.datetime.now(dt.timezone.utc)
     lo, hi = now - dt.timedelta(hours=KEEP_PAST_H), now + dt.timedelta(days=KEEP_AHEAD_D)
     chans, progs, report = [], [], []
@@ -64,6 +87,12 @@ def main(cfg='channels.json', out='guide.xml.gz'):
         except Exception as e:
             report.append(f'PARTIAL {url}: {e}')
         report.append(f'{len(seen):4d}/{len(idmap):<4d} channels {n:6d} shows {time.time() - t0:5.0f}s  {url}')
+        print(report[-1], flush=True)
+    dmap = conf.get('dummy', {})
+    if dmap:
+        dc, dp = dummies(dmap, lo, hi)
+        chans += dc; progs += dp
+        report.append(f'{len(dc):4d}/{len(dmap):<4d} channels {len(dp):6d} shows     0s  placeholder guide (24/7 news streams)')
         print(report[-1], flush=True)
     with gzip.open(out, 'wt', encoding='utf-8') as o:
         o.write('<?xml version="1.0" encoding="UTF-8"?>\n<tv generator-info-name="Free Channels combined guide">\n')
