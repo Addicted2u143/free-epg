@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
-"""Free Channels combined guide builder (v2).
+"""Free Channels combined guide builder (v3).
 
 Reads channels.json (which guide IDs to take from which source), downloads each
 source, keeps only those channels, and writes one small guide.xml.gz.
 v2: also writes placeholder ("dummy") listings for 24/7 streams that have no
 real schedule (channels.json "dummy" section), so TiviMate never says No information.
+v3: any channel whose guide came back empty gets a simple placeholder
+("fallback" section) with the channel name, instead of No information.
 Runs every night on GitHub Actions. Nothing to edit here day to day.
 """
 import gzip, json, sys, time, urllib.request, datetime as dt
@@ -13,7 +15,8 @@ from lxml import etree
 
 KEEP_PAST_H = 6      # keep shows that ended up to 6 hours ago
 KEEP_AHEAD_D = 4     # keep shows starting up to 4 days ahead
-DUMMY_BLOCK_H = 1    # length of each placeholder block, in hours
+DUMMY_BLOCK_H = 1    # length of each news placeholder block, in hours
+FALLBACK_BLOCK_H = 2 # length of each no-guide placeholder block, in hours
 UA = 'Mozilla/5.0 (FreeChannelsEPG; 1 download per source per day)'
 
 def when(s):
@@ -56,6 +59,24 @@ def dummies(dmap, lo, hi):
             t = e
     return chans, progs
 
+def fallbacks(fmap, have, lo, hi):
+    """Placeholder blocks titled with the channel name, only for channels that got no shows."""
+    chans, progs = [], []
+    start = lo.replace(minute=0, second=0, microsecond=0)
+    for cid, name in fmap.items():
+        if cid in have:
+            continue
+        chans.append(f'<channel id={quoteattr(cid)}><display-name>{escape(name)}</display-name></channel>\n')
+        title = escape(name)
+        desc = escape('No guide listings available for this channel.')
+        t = start
+        while t < hi:
+            e = t + dt.timedelta(hours=FALLBACK_BLOCK_H)
+            progs.append(f'<programme start="{t:%Y%m%d%H%M%S} +0000" stop="{e:%Y%m%d%H%M%S} +0000" '
+                         f'channel={quoteattr(cid)}><title>{title}</title><desc>{desc}</desc></programme>\n')
+            t = e
+    return chans, progs
+
 def main(cfg='channels.json', out='guide.xml.gz'):
     conf = json.load(open(cfg, encoding='utf-8'))
     sources = conf['sources']
@@ -93,6 +114,21 @@ def main(cfg='channels.json', out='guide.xml.gz'):
         dc, dp = dummies(dmap, lo, hi)
         chans += dc; progs += dp
         report.append(f'{len(dc):4d}/{len(dmap):<4d} channels {len(dp):6d} shows     0s  placeholder guide (24/7 news streams)')
+        print(report[-1], flush=True)
+    fmap = conf.get('fallback', {})
+    if fmap:
+        have = set()
+        for p in progs:
+            i = p.find('channel="')
+            if i >= 0:
+                have.add(p[i + 9:p.index('"', i + 9)])
+        fc, fp = fallbacks(fmap, have, lo, hi)
+        import re as _re
+        idof = lambda c: (_re.search(r'id=["\']([^"\']*)', c) or [None, None])[1]
+        cids = {idof(c) for c in chans}
+        chans += [c for c in fc if idof(c) not in cids]
+        progs += fp
+        report.append(f'{len(fc):4d}/{len(fmap):<4d} channels {len(fp):6d} shows     0s  placeholder guide (channels with no listings)')
         print(report[-1], flush=True)
     with gzip.open(out, 'wt', encoding='utf-8') as o:
         o.write('<?xml version="1.0" encoding="UTF-8"?>\n<tv generator-info-name="Free Channels combined guide">\n')
