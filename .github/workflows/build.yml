@@ -1,7 +1,7 @@
 name: Build guide
 on:
   schedule:
-    - cron: '17 11 * * *'   # every day at 4:17 AM Arizona time
+    - cron: '17 */4 * * *'   # every day at 4:17 AM Arizona time
   workflow_dispatch:         # adds a "Run workflow" button for a manual rebuild
 permissions:
   contents: write
