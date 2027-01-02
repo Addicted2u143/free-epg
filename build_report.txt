@@ -1,0 +1,75 @@
+Built 2027-01-02 11:30 UTC: 3126 channels, 229363 shows
+ 209/209  channels  11453 shows     1s  https://epg.kanya.io/us/guide.xml.gz
+  48/48   channels   3424 shows    32s  https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz
+   3/3    channels    510 shows     1s  https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz
+  13/13   channels    568 shows     1s  https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz
+   2/2    channels    200 shows     0s  https://epgshare01.online/epgshare01/epg_ripper_DK1.xml.gz
+   4/5    channels    561 shows     1s  https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz
+   1/1    channels     84 shows     0s  https://epgshare01.online/epgshare01/epg_ripper_NO1.xml.gz
+   1/1    channels    144 shows     0s  https://epgshare01.online/epgshare01/epg_ripper_NZ1.xml.gz
+   2/2    channels     87 shows     0s  https://epgshare01.online/epgshare01/epg_ripper_PH2.xml.gz
+   4/4    channels    281 shows     1s  https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz
+   9/9    channels    610 shows     1s  https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz
+   1/1    channels    101 shows     0s  https://epgshare01.online/epgshare01/epg_ripper_SE1.xml.gz
+   1/1    channels     63 shows     0s  https://epgshare01.online/epgshare01/epg_ripper_SG1.xml.gz
+  24/24   channels   1676 shows     1s  https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz
+  37/37   channels   3798 shows     2s  https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz
+   6/6    channels     85 shows     0s  https://epgshare01.online/epgshare01/epg_ripper_WHALETVPLUS1.xml.gz
+   2/2    channels     85 shows     0s  https://epgshare01.online/epgshare01/epg_ripper_ZA1.xml.gz
+   1/1    channels      0 shows     0s  https://i.mjh.nz/Foxtel/epg.xml.gz
+   1/1    channels      1 shows     0s  https://i.mjh.nz/Plex/au.xml.gz
+   1/1    channels     83 shows     1s  https://i.mjh.nz/Plex/gb.xml.gz
+   1/1    channels     51 shows     0s  https://i.mjh.nz/Plex/nz.xml.gz
+  15/15   channels    401 shows     0s  https://i.mjh.nz/Plex/us.xml.gz
+   5/5    channels    113 shows     1s  https://i.mjh.nz/PlutoTV/all.xml.gz
+ 131/139  channels   3324 shows     1s  https://i.mjh.nz/PlutoTV/ca.xml.gz
+  63/65   channels   1565 shows     1s  https://i.mjh.nz/PlutoTV/dk.xml.gz
+  97/97   channels   2330 shows     0s  https://i.mjh.nz/PlutoTV/gb.xml.gz
+  48/48   channels   1230 shows     0s  https://i.mjh.nz/PlutoTV/no.xml.gz
+  57/57   channels   1404 shows     0s  https://i.mjh.nz/PlutoTV/se.xml.gz
+ 387/391  channels   7950 shows     0s  https://i.mjh.nz/PlutoTV/us.xml.gz
+  73/73   channels   7256 shows     1s  https://i.mjh.nz/Roku/all.xml.gz
+  45/46   channels   2917 shows     1s  https://i.mjh.nz/SamsungTVPlus/au.xml.gz
+  19/19   channels   1193 shows     1s  https://i.mjh.nz/SamsungTVPlus/ca.xml.gz
+ 113/113  channels   6171 shows     1s  https://i.mjh.nz/SamsungTVPlus/gb.xml.gz
+   5/5    channels    308 shows     0s  https://i.mjh.nz/SamsungTVPlus/in.xml.gz
+ 386/390  channels  23301 shows     1s  https://i.mjh.nz/SamsungTVPlus/us.xml.gz
+   1/1    channels    154 shows     1s  https://i.mjh.nz/au/Melbourne/epg.xml.gz
+   1/1    channels    122 shows     1s  https://i.mjh.nz/au/Sydney/epg.xml.gz
+   0/14   channels      0 shows     1s  https://iptv-epg.org/files/epg-au.xml.gz
+   1/2    channels    147 shows     2s  https://iptv-epg.org/files/epg-ca.xml.gz
+FAILED  https://iptv-epg.org/files/epg-en.xml.gz
+   8/46   channels    847 shows    11s  https://iptv-epg.org/files/epg-us.xml.gz
+  20/20   channels   1670 shows     0s  https://raw.githubusercontent.com/BuddyChewChew/RakutenTV/main/epg.xml
+  16/16   channels    152 shows     0s  https://raw.githubusercontent.com/BuddyChewChew/airy-playlist-generator/main/airy_channels.xml
+  17/17   channels    151 shows     0s  https://raw.githubusercontent.com/BuddyChewChew/fast-channels/main/lg/epg.xml
+ 247/247  channels   1235 shows     0s  https://raw.githubusercontent.com/BuddyChewChew/fast-channels/main/localnow/epg.xml
+   2/4    channels     26 shows     0s  https://raw.githubusercontent.com/BuddyChewChew/fast-channels/main/roku/roku-epg.xml
+  47/48   channels   2332 shows     1s  https://raw.githubusercontent.com/BuddyChewChew/tcl-playlist-generator/refs/heads/main/tcl_epg.xml
+   3/3    channels      0 shows     0s  https://raw.githubusercontent.com/BuddyChewChew/tubi-scraper/main/tubi_epg.xml
+  27/27   channels   1330 shows     0s  https://raw.githubusercontent.com/BuddyChewChew/xumo-playlist-generator/main/playlists/xumo_epg.xml.gz
+  40/45   channels   3465 shows     4s  https://raw.githubusercontent.com/ferteque/Curated-M3U-Repository/main/epg6.xml.gz
+  11/11   channels    278 shows     1s  https://www.open-epg.com/files/australia.xml.gz
+   4/4    channels    170 shows     2s  https://www.open-epg.com/files/canada.xml.gz
+   1/1    channels    202 shows     1s  https://www.open-epg.com/files/colombia.xml.gz
+   5/5    channels    260 shows     1s  https://www.open-epg.com/files/czech.xml.gz
+   2/2    channels    202 shows     1s  https://www.open-epg.com/files/germany.xml.gz
+   2/2    channels     47 shows     1s  https://www.open-epg.com/files/india.xml.gz
+   1/1    channels     89 shows     1s  https://www.open-epg.com/files/ireland.xml.gz
+   1/1    channels      7 shows     1s  https://www.open-epg.com/files/newzealand.xml.gz
+   2/2    channels     85 shows     2s  https://www.open-epg.com/files/poland.xml.gz
+   2/2    channels     81 shows     1s  https://www.open-epg.com/files/qatar.xml.gz
+   5/5    channels    148 shows     1s  https://www.open-epg.com/files/romania.xml.gz
+   2/2    channels    126 shows     3s  https://www.open-epg.com/files/russia.xml.gz
+   1/1    channels     27 shows     1s  https://www.open-epg.com/files/saudiarabia.xml.gz
+   1/1    channels     19 shows     1s  https://www.open-epg.com/files/singapore.xml.gz
+   2/2    channels    118 shows     1s  https://www.open-epg.com/files/spain.xml.gz
+  12/12   channels    766 shows     1s  https://www.open-epg.com/files/unitedkingdom.xml.gz
+ 122/122  channels   4313 shows     6s  https://www.open-epg.com/files/unitedstates.xml.gz
+   1/1    channels     35 shows     1s  https://www.open-epg.com/files/uruguay.xml.gz
+   1/1    channels      0 shows     1s  https://www.open-epg.com/files/vietnam.xml.gz
+FAILED  https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/tubi_epg.xml
+  43/43   channels    215 shows     1s  https://raw.githubusercontent.com/abercrombie9585/parents-boston-tv/main/guide.xml
+ 187/200  channels  19261 shows     0s  placeholder guide (24/7 news streams)
+ 503/2874 channels  26156 shows     0s  placeholder guide (channels with no listings)
+2440      channels  81879 shows     0s  filler for gaps and after real listings run out
